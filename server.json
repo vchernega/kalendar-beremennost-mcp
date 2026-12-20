@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.kalendar-beremennost/pregnancy-calendar",
+  "description": "Explore 42 weeks of pregnancy in Russian and count days to week 40 without personal dates.",
+  "title": "Pregnancy Calendar RU",
+  "version": "1.0.0",
+  "websiteUrl": "https://kalendar-beremennost.ru/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kalendar-beremennost.ru/mcp/"
+    }
+  ]
+}
