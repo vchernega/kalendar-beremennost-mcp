@@ -10,13 +10,21 @@
             "type": "integer",
             "minimum": 1,
             "maximum": 42,
-            "description": "Номер текущей недели, 1–42"
+            "description": "Номер текущей недели, 1–42",
+            "examples": [
+              24
+            ]
           }
         },
         "required": [
           "week"
         ],
-        "additionalProperties": false
+        "additionalProperties": false,
+        "examples": [
+          {
+            "week": 24
+          }
+        ]
       },
       "annotations": {
         "readOnlyHint": true,
@@ -35,20 +43,32 @@
             "type": "integer",
             "minimum": 0,
             "maximum": 42,
-            "description": "Полных акушерских недель, 0–42"
+            "description": "Полных акушерских недель, 0–42",
+            "examples": [
+              27
+            ]
           },
           "days": {
             "type": "integer",
             "minimum": 0,
             "maximum": 6,
             "description": "Дней сверх полных недель, 0–6. По умолчанию 0",
-            "default": 0
+            "default": 0,
+            "examples": [
+              3
+            ]
           }
         },
         "required": [
           "weeks"
         ],
-        "additionalProperties": false
+        "additionalProperties": false,
+        "examples": [
+          {
+            "weeks": 27,
+            "days": 3
+          }
+        ]
       },
       "annotations": {
         "readOnlyHint": true,
@@ -64,7 +84,10 @@
         "type": "object",
         "properties": {},
         "required": [],
-        "additionalProperties": false
+        "additionalProperties": false,
+        "examples": [
+          {}
+        ]
       },
       "annotations": {
         "readOnlyHint": true,
