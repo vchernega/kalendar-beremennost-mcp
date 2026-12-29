@@ -1,5 +1,7 @@
 # Календарь беременности · Pregnancy Calendar RU
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vchernega-kalendar-beremennost-mcp-235a20e0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vchernega-kalendar-beremennost-mcp-235a20e0)
+
 Russian educational calendar at kalendar-beremennost.ru. Read public weekly guides and calculate days to week 40 without a personal date. Not medical advice.
 
 [Website and connection guide](https://kalendar-beremennost.ru/mcp/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/ru.kalendar-beremennost%2Fpregnancy-calendar/versions/latest) · [Input schemas](tools.json)
